@@ -36,6 +36,11 @@ back_to_top_text: "Наверх"
 
 footer_content: "Справочник по химии. Формулы отрисовываются библиотекой CharChem."
 
+# Не показывать deprecation-предупреждения Sass из гемов (just-the-docs).
+# Свои SCSS-предупреждения при этом останутся видимыми.
+sass:
+  quiet_deps: true
+
 exclude:
   - Gemfile
   - Gemfile.lock
