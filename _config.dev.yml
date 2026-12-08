@@ -1,0 +1,8 @@
+# Локальные переопределения для `jekyll serve`.
+# Запуск: bundle exec jekyll serve --config _config.yml,_config.dev.yml
+#
+# На GitHub Pages используется remote_theme из _config.yml (плагин там встроен).
+# Локально remote_theme не работает без gem "jekyll-remote-theme",
+# поэтому тему берём из установленного гема just-the-docs.
+theme: just-the-docs
+remote_theme:

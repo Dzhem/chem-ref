@@ -6,4 +6,3 @@ _site/
 .gigatool/
 /vendor/
 assets/js/charchem2.js.map
-_config.dev.yml

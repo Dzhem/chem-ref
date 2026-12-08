@@ -33,7 +33,7 @@
 ```
 .
 ├── _config.yml              # настройки сайта, тема, baseurl
-├── _config.dev.yml          # локальные переопределения (не в git)
+├── _config.dev.yml          # локальные переопределения для jekyll serve
 ├── Gemfile / Gemfile.lock   # зависимости сборки
 ├── index.md                 # главная страница
 ├── _includes/
@@ -55,7 +55,7 @@ bundle exec jekyll serve --config _config.yml,_config.dev.yml
 
 Сайт: http://localhost:4000/chem-ref/
 
-Два конфига нужны потому, что `remote_theme` без гема `jekyll-remote-theme` локально не работает — `_config.dev.yml` подменяет его на `theme: just-the-docs` из установленного гема.
+Два конфига нужны потому, что `remote_theme` без гема `jekyll-remote-theme` локально не работает — `_config.dev.yml` подменяет его на `theme: just-the-docs` из установленного гема. GitHub Pages читает только `_config.yml`, поэтому на публикацию этот файл не влияет.
 
 ## Как вставлять формулы
 
